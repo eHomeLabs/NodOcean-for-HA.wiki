@@ -24,6 +24,9 @@ Les produits EnOcean NodOn ne permettent pas de relire leurs réglages. Home Ass
 **Mon produit NodOn n'est pas dans la liste.**
 La liste couvre les 16 produits EnOcean NodOn actuels. Pour en demander un autre, ouvrez une [issue](https://github.com/eHomeLabs/NodOcean-for-HA/issues).
 
+**Mon produit d'une autre marque ressemble au module NodOn mais n'est pas dans la liste.**
+La liste couvre les 16 produits EnOcean de marque NodOn mais vous pouvez appairer un produit similaire de type Ubiwizz, Evology, ...
+
 **Les produits Zigbee NodOn sont-ils pris en charge ?**
 Non, cette intégration est dédiée aux produits EnOcean. Les produits Zigbee NodOn s'intègrent avec ZHA ou Zigbee2MQTT.
 
