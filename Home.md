@@ -4,7 +4,7 @@
 
 **NodOcean for HA** intègre les produits **EnOcean NodOn** dans Home Assistant. On choisit son produit dans une liste, on suit la consigne affichée, et Home Assistant fait le reste : pas de profil EEP à chercher, pas d'identifiant à recopier, pas de YAML, pas de MQTT.
 
-> Intégration indépendante, non affiliée à Home Assistant / Nabu Casa ni approuvée par eux.
+> Intégration indépendante non affiliée.
 
 ## Par où commencer
 
