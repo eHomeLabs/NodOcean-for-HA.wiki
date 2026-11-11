@@ -23,34 +23,59 @@ Une clé ne peut servir qu'à **une seule** intégration à la fois. Avant d'ins
 2. Arrêtez les add-ons qui utiliseraient la clé (EnOcean MQTT, EnOceanMQTT UI…).
 3. Si Home Assistant propose la clé dans **Découvertes** avec l'intégration EnOcean native, cliquez sur **Ignorer**.
 
-## 3. Installer avec HACS (recommandé)
 
-> ℹ️ NodOcean for HA n'est **pas encore dans le catalogue HACS par défaut** : la demande d'inscription est en cours de traitement chez HACS. En attendant, une recherche directe dans HACS ne le trouve pas. Il faut d'abord l'ajouter comme **dépôt personnalisé**. Cette étape n'est à faire qu'une seule fois.
+## 3. Installer depuis Home Assistant Marketplace (recommandé)
 
-**Ajouter le dépôt personnalisé**
+> ℹ️ **NodOcean for HA est disponible directement dans le catalogue Home Assistant Marketplace.** Depuis Home Assistant 2026.11, Marketplace remplace HACS et est intégré nativement à Home Assistant. Aucun dépôt personnalisé n'est nécessaire.
 
-1. Dans Home Assistant, ouvrez **HACS** (menu de gauche).
-2. Cliquez sur **⋮** (en haut à droite), puis sur **Dépôts personnalisés**.
-3. Dans **Dépôt**, collez l'adresse `https://github.com/eHomeLabs/NodOcean-for-HA`.
-4. Dans **Type**, choisissez **Intégration**, puis cliquez sur **Ajouter**. Le dépôt apparaît dans la liste : fermez la fenêtre.
+### Installer NodOcean for HA
 
-Raccourci : ce bouton ouvre HACS et propose d'ajouter le dépôt personnalisé à votre place (Home Assistant doit être accessible depuis ce navigateur).
+1. Dans Home Assistant, ouvrez **Paramètres → Marketplace**.
+2. Recherchez **NodOcean for HA** dans le catalogue.
+3. Ouvrez sa fiche et cliquez sur **Installer**.
+4. Confirmez l'installation et suivez les instructions affichées.
+5. Si nécessaire, rendez-vous dans **Paramètres → Appareils et services → Ajouter une intégration**, puis recherchez **NodOcean for HA**.
+6. Passez à la [Configuration de la clé](Configuration-de-la-clé).
 
-[![Ouvrir dans HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=eHomeLabs&repository=NodOcean-for-HA&category=integration)
+### Accès direct à Marketplace
 
-**Télécharger l'intégration**
+Ce bouton permet d'accéder directement à la fiche NodOcean for HA depuis votre navigateur (Home Assistant doit être accessible).
 
-5. Recherchez **NodOcean for HA** dans HACS, ouvrez-le et cliquez sur **Télécharger** (choisissez la dernière version).
-6. **Redémarrez Home Assistant** (Paramètres → Système → Redémarrer).
-7. Passez à la [Configuration de la clé](Configuration-de-la-clé).
+[![Ouvrir dans Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=eHomeLabs&repository=NodOcean-for-HA&category=integration)
 
-Quand NodOcean for HA sera accepté au catalogue par défaut, le dépôt personnalisé continuera de fonctionner : rien à refaire.
+### Alternative : ajouter le dépôt manuellement
 
-## 4. Installation manuelle (sans HACS)
+Si NodOcean for HA n'apparaît pas dans votre catalogue Marketplace :
 
-1. Téléchargez la [dernière version](https://github.com/eHomeLabs/NodOcean-for-HA/releases/latest) (fichier « Source code (zip) »).
-2. Copiez le dossier `custom_components/nodon_enocean` dans le dossier `config/custom_components/` de Home Assistant (créez `custom_components` s'il n'existe pas).
+1. Dans Home Assistant, ouvrez **Paramètres → Marketplace**.
+2. Sélectionnez **Ajouter depuis un lien**.
+3. Collez l'adresse du dépôt :
+
+   `https://github.com/eHomeLabs/NodOcean-for-HA`
+
+4. Validez l'ajout du dépôt.
+5. Ouvrez sa fiche et cliquez sur **Installer**.
+6. Passez à la [Configuration de la clé](Configuration-de-la-clé).
+
+> ℹ️ L'ajout manuel d'un dépôt peut nécessiter de connecter votre compte GitHub au Marketplace.
+
+### Vous utilisiez déjà HACS ?
+
+Si vous avez installé NodOcean for HA via HACS avant Home Assistant 2026.11, **aucune réinstallation n'est nécessaire**.
+
+Les intégrations et dépôts personnalisés existants sont conservés lors de la migration vers Marketplace.
+
+> **Compatibilité :** pour les versions de Home Assistant antérieures à 2026.11, l'installation via HACS reste applicable.
+
+### Installation manuelle (sans Marketplace)
+
+Vous pouvez également installer NodOcean for HA manuellement :
+
+1. Téléchargez la dernière version depuis les [Releases GitHub](https://github.com/eHomeLabs/NodOcean-for-HA/releases).
+2. Copiez le dossier `custom_components/nodon_enocean` dans le répertoire `config/custom_components/` de Home Assistant.
 3. Redémarrez Home Assistant.
+4. Passez à la [Configuration de la clé](Configuration-de-la-clé).
+
 
 ## 5. Mettre à jour
 
